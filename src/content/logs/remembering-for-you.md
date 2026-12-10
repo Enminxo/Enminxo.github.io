@@ -29,7 +29,7 @@ The glasses' camera is wired to a phone, which sends only 8 photos of every 15 s
 
 ### What is new, and what is not
 
-The recipe, "describe, then read", is not mine: LLoVi [1] and LifelongMemory [2] showed it works on long videos, and Lando et al. [3, 4] write the diary as the video arrives. I follow their design. The closest system on real glasses, VisionClaw [5] (Meta Ray-Ban), recalls the past but keeps no running diary and does not measure how often it is right.
+I follow the "describe, then read" design of LLoVi [1] and LifelongMemory [2], which showed it works on long videos, and of Lando et al. [3, 4], who write the diary as the video arrives. The closest system on real glasses, VisionClaw [5] (Meta Ray-Ban), recalls the past but keeps no running diary and does not measure how often it is right.
 
 ### On my own glasses: the window I closed
 
